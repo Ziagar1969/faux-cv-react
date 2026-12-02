@@ -1,29 +1,37 @@
-function Header () {
+import { NavLink } from "react-router-dom";
+
+
+function Header() {
     return (
         <nav className=" navbar navbar-expand-lg navbar-dark bg-dark">
-        <div className="container">
-        <a href="#" className="navbar-brand">Jane DOE</a>{/* Logo */}
+            <div className="container">
+                <NavLink className="navbar-brand">Jane DOE</NavLink>{/* Logo */}
 
-        <button className="navbar-toggler" 
-        type="button"
-        data-bs-toggle="collapse" 
-        data-bs-target="#menuPrincipal">
+                <button className="navbar-toggler"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#menuPrincipal">
 
-        <span className="navbar-toggler-icon"></span>{/* Icône 3barres */}
-        </button> {/* Bouton hamburger */}
+                    <span className="navbar-toggler-icon"></span>{/* Icône 3barres */}
+                </button> {/* Bouton hamburger */}
 
-        <div className="collapse navbar-collapse" id="menuPrincipal">
-            <ul className="navbar-nav ms-auto text-uppercase">
-                <li className="nav-item"><a href="#" className="nav-link active">Accueil</a></li>
-                <li className="nav-item"><a href="#" className="nav-link">Services</a></li>
-                  <li className="nav-item"><a href="#" className="nav-link">Réalisations</a></li>
-                   <li className="nav-item"><a href="#" className="nav-link">Blog</a></li>
-                     <li className="nav-item"><a href="#" className="nav-link">Me contacter</a></li> 
-               
-            </ul>
-        </div> {/* Zone dépliable */}
+                <div className="collapse navbar-collapse" id="menuPrincipal">
+                    <ul className="navbar-nav ms-auto text-uppercase">
+                        <li className="nav-item">
+                            <NavLink to="/" end className="nav-link">Accueil</NavLink></li>
+                        <li className="nav-item">
+                            <NavLink className="nav-link" to="/services">Services</NavLink></li>
+                        <li className="nav-item">
+                            <NavLink className="nav-link"to="/realisations">Réalisations</NavLink></li>
+                        <li className="nav-item">
+                            <NavLink className="nav-link"to="/blog">Blog</NavLink></li>
+                        <li className="nav-item">
+                            <NavLink className="nav-link" to="/contact">Me contacter</NavLink></li>
 
-        </div> {/* fin container */}
+                    </ul>
+                </div> {/* Zone dépliable */}
+
+            </div> {/* fin container */}
         </nav>
     )
 }

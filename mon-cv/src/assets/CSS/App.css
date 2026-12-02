@@ -1,18 +1,17 @@
 /* Import de la police Nunito Sans depuis Google Fonts */
 @import url('https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@300;400;600;700&display=swap');
 
-/* Nettoyage de base */
 * {
   margin: 0;
   padding: 0;
   box-sizing: border-box;
 }
 
-/* Styles globaux avec vos couleurs et votre police */
+/* Styles globaux */
 body {
   font-family: 'Nunito Sans', sans-serif;
-  color: #444444;           /* Texte standard */
-  background-color: #EEEEEE; /* Fond global */
+  color: #444444;          
+  background-color: #EEEEEE; 
   line-height: 1.6;
 }
 
@@ -28,3 +27,28 @@ h1, h2, h3, h4, h5, h6 {
   flex-direction: column;
   min-height: 100vh;
 }
+
+.card-img-top {
+    height: 250px;
+    object-fit: cover;
+}
+
+.navbar .nav-link:hover,
+footer a {
+  transition: color 0.2s ease, opacity 0.2 ease;
+}
+
+.navbar .nav-link:hover,
+footer a:hover {
+  color: rgba(255, 255, 255, 0.8) !important;
+}
+
+.card:hover i {
+  color:#cde1f8 !important;
+}
+
+.btn-primary:hover {
+  background-color: #298eff !important;
+  border-color: #298eff !important;
+}
+

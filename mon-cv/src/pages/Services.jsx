@@ -18,7 +18,7 @@ function Services () {
       <div className="col-md-4"> 
         <div className="card h-100 shadow-sm border-0">    
           <div className="card-body p-4 text-center">
-         <i className="bi bi-palette fs-1 text-primary mb-3 d-block"></i>
+         <i className="fa-brands fa-figma fs-1 text-primary mb-3 d-block"></i>
 
     <h3 className="card-title fw-bold mb-3">Design UI/UX</h3>
       <p className="card-text text muted">Création de maquettes modernes, prototypes interactifs et identités visuelles sur Figma.</p>
@@ -31,7 +31,7 @@ function Services () {
         <div className="card h-100 shadow-sm border-0">    
      
          <div className="card-body p-4 text-center">
-         <i className="bi bi-code-slash fs-1 text-primary mb-3 d-block"></i>
+         <i className="fa-solid fa-file-code fs-1 text-primary mb-3 d-block"></i>
 
           <h3 className="card-title fw-bold mb-3">Intégration Web</h3>
           <p className="card-text text muted">Création de maquettes modernes, prototypes interactifs et identités visuelles sur Figma.</p>
@@ -44,7 +44,7 @@ function Services () {
         <div className="card h-100 shadow-sm border-0">    
       
          <div className="card-body p-4 text-center"> 
-    <i className="bi bi-laptop fs-1 text-primary mb-3 d-block"></i>
+    <i className="fa-brands fa-react fs-1 text-primary mb-3 d-block"></i>
      
           <h3 className="card-title fw-bold mb-3">Développement React</h3>
           <p className="card-text text muted">Applications React</p>
