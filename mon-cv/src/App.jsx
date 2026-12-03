@@ -4,20 +4,25 @@ import Accueil from './pages/Accueil.jsx';
 import Services from './pages/Services';
 import Header from './components/Header';
 import Footer from './components/Footer';
+import Banner from "./components/Banner";
 import Blog from './pages/Blog';
 import Réalisations from './pages/Réalisations.jsx';
 import Contact from './pages/Contact.jsx';
 import MentionsLegales
  from './pages/MentionsLegales.jsx';
  import GithubProfile from './pages/GithubProfile.jsx';
+ 
 
 
 
 function App() {
+ 
+ 
+
   return (
     <BrowserRouter>
        <Header/>  
-
+     <Banner />
 
        <main>
           <Routes>
