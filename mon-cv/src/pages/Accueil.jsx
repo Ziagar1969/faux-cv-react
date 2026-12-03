@@ -3,7 +3,7 @@ import photo_profil from "../assets/images/profil/photo_profil.jpg";
 
 function Home() {
   return (
-    <main>
+    <div> {/* Div dont la fonction est 'main' */}
       {/* Section 1 : Hero avec image de fond, titres et bouton interactif */}
       <section className="hero-section">
         <div className="hero-content">
@@ -100,7 +100,7 @@ function Home() {
         </div> {/* Fin de la row */}
       </section>
 
-    </main>
+    </div>
   );
 }
 

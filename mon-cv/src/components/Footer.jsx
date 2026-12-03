@@ -32,7 +32,7 @@ function Footer() {
 
                     <div className="col-md-6 col-lg-3"> {/* Colonne 1 */}
 
-                        <h5 className="text-white fw-bold mb-3">Jane Doe</h5>
+                        <p className=" h5 text-white fw-bold mb-3">Jane Doe</p>
                         <address className="fst-normal text-white-50">
                             <p className="mb-1">186, Rue des Glycines</p>
                             <p className="mb-1">83000 TOULON</p>
@@ -59,7 +59,7 @@ function Footer() {
                     </div> {/* Fin colonne 1 */}
 
                     {/* Colonne 2 */} <div className="col-md-6 col-lg-3">
-                        <h5 className="text-white text-opacity-75 fw-bold mb-3">Liens utiles</h5>
+                        <p className=" h5 text-white text-opacity-75 fw-bold mb-3">Liens utiles</p>
                         <ul className="list-unstyled text-uppercase">
                             <li className="mb-1"><Link to='/' className="text-white-50 text-decoration-none" ><i className="fa-solid fa-chevron-right text-primary me-1"></i>Accueil</Link></li>
                             <li className="mb-1"><a className="text-white-50 text-decoration-none" href="/#about" ><i className="fa-solid fa-chevron-right text-primary me-1"></i>à propos</a></li>
@@ -71,7 +71,7 @@ function Footer() {
 
                     {/* Colonne 3 */}
                     <div className="col-md-6 col-lg-3">
-                        <h5 className="text-white text-opacity-75 fw-bold mb-3">Réalisations</h5>
+                        <p className=" h5 text-white text-opacity-75 fw-bold mb-3">Réalisations</p>
                         <ul className="list-unstyled">
                             <li className="mb-1">
                                 <Link to="realisations" className="text-white-50 text-decoration-none" href="/maquette-probeats"><i className="fa-solid fa-chevron-right text-primary me-1"></i>Maquette ProBeats avec Figma</Link></li>
@@ -87,7 +87,7 @@ function Footer() {
                     {/* Colonne 4 */}
 
                     <div className="col-md-6 col-lg-3">
-                        <h5 className="text-white text-opacity-75 fw-bold mb-3">Mes derniers articles</h5>
+                        <p className=" h5 text-white text-opacity-75 fw-bold mb-3">Mes derniers articles</p>
                         <ul className="list-unstyled">
                             <li className="mb-1">
                                 <a href="/blog#article-1" className="text-white-50 text-decoration-none"><i className="fa-solid fa-chevron-right text-primary me-1"></i>Maquetter avec Figma</a>
